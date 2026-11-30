@@ -8,14 +8,14 @@
 // - Hashed assets (scripts, styles) and fonts: cache first, since their
 //   names change whenever their content does.
 
-const CACHE = 'lexicade-d903ce8b9f79';
+const CACHE = 'lexicade-0ad10922e66b';
 const PRECACHE = [
   "/puzzles/lexicade/",
   "/puzzles/lexicade/journey/",
   "/puzzles/lexicade/how-to-play/",
-  "/puzzles/lexicade/assets/index-Bwo2Du2b.js",
-  "/puzzles/lexicade/assets/tutorial-DEdjxSNi.js",
-  "/puzzles/lexicade/assets/index-z17-ivlq.css",
+  "/puzzles/lexicade/assets/index-CgdZzO-F.js",
+  "/puzzles/lexicade/assets/tutorial-BOpdwL4j.js",
+  "/puzzles/lexicade/assets/index-CB4UsanF.css",
   "/puzzles/lexicade/assets/par.worker-BU_T4ZfI.js",
   "/puzzles/lexicade/apple-touch-icon.png",
   "/puzzles/lexicade/dict/blocked.txt",
